@@ -1,0 +1,16 @@
+{
+  "name": "discord-sniper",
+  "version": "1.0.0",
+  "description": "Discord vanity URL claim bot (TLS-based)",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "extract-json-from-string": "^1.0.1",
+    "ws": "^8.18.3"
+  },
+  "author": "",
+  "license": "MIT"
+}
