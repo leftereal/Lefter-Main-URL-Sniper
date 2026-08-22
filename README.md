@@ -1,16 +1,3 @@
-Selamin aleykum kuzenim botu istedigin gibi inceleyebilir,
-didik didik edebilir bakabilirsin herhangi bir kotu amacli program yok.
-Yani yeni basladiysan kisa ozet geciyorum yapacaklarin altta.
-1. ADIM: Config.json ve index.js bölümlerinde gerekli yerleri doldur.
-2. ADIM: Ardından dosyada yukarıdaki dosya cubugundan cmd yazıp cmd ac ve şu komudu yaz 'go build mfa.go' bu komut mfa yı kolay baslatman icin exe haline getiricek start.bat gorevi goruyor.
-3. ADIM: ilk once mfa.exe yi sonra start.bat ı ac mfa alındı logu alırsan tamam alıyor mfa yı + olarak start.bat cmd ekranına log atmıyor o yuzden korkma bot calısmıyo fln sanma bir sorunun olursa altta discordum var.
-
-NOT: BU KOD BOOST DUSENİ CEKEBİLME OZELLİGİNE SAHİPTİR GONUL RAHATLİGİ İLE KULLANABİLİRSİN
-
-DISCORD : 19x63
-
-ENGLİSH: 
-
 Hey, bro. You can check out the bot as much as you want, go through it in detail—there’s nothing malicious in the code.
 If you’re just getting started, here’s a quick summary of what you need to do:
 
